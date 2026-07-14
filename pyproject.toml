@@ -1,0 +1,7 @@
+[project]
+name = "model-json-guard"
+version = "0.1.0"
+description = "Validate JSONL model responses and quarantine invalid rows."
+authors = [{ name = "I. Ribeiro" }]
+requires-python = ">=3.10"
+dependencies = []
